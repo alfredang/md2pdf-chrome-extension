@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MD to PDF</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>MD to PDF</h1>
+      <div class="controls">
+        <input type="text" id="filename" placeholder="document" class="filename-input">
+        <span class="filename-ext">.pdf</span>
+        <button id="download-btn" class="download-btn">Download PDF</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="pane editor-pane">
+        <div class="pane-header">Markdown</div>
+        <textarea id="editor" placeholder="Paste or type your Markdown here..."></textarea>
+      </div>
+
+      <div class="pane preview-pane">
+        <div class="pane-header">Preview</div>
+        <div id="preview" class="markdown-body"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="lib/marked.min.js"></script>
+  <script src="lib/html2pdf.bundle.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
